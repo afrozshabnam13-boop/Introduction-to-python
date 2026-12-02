@@ -1,0 +1,6 @@
+print("Hello, World!")
+print("I Am 15 years old.")
+print("I am fond of watches.")
+print("2+2=4",2+2)
+print("welcome to my world",8)
+print("hello!",end="goodbye")
